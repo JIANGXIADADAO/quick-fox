@@ -1,0 +1,9 @@
+{
+  "name": "quick-fox",
+  "version": "0.1.0",
+  "description": "Browser automation CLI — screenshot, scrape, and watch any webpage from the terminal.",
+  "main": "cli.js",
+  "bin": { "fox": "./cli.js" },
+  "license": "MIT",
+  "scripts": { "test": "node test.js" }
+}
